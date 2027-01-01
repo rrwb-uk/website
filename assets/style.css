@@ -614,3 +614,60 @@ section {
     display: none;
   }
 }
+
+/* Gallery */
+.gallery-photo {
+  display: block;
+}
+
+.gallery-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+.gallery video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 478 / 850;
+  object-fit: cover;
+  border-radius: 14px;
+  background: var(--line);
+}
+
+.gallery figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+}
+
+/* Keep the menu on one line on tablets */
+.nav .btn {
+  white-space: nowrap;
+}
+
+@media (min-width: 861px) and (max-width: 1020px) {
+  .nav ul {
+    gap: 1rem;
+  }
+}
