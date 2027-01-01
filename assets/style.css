@@ -671,3 +671,11 @@ section {
     gap: 1rem;
   }
 }
+
+/* About photo */
+.about-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
